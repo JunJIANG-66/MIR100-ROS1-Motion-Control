@@ -66,7 +66,7 @@ hostname -I
 Example:
 
 ```text
-192.168.99.150
+192.168.99.115
 ```
 
 This IP address must be reachable by the MiR100 robots.
