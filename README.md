@@ -91,7 +91,7 @@ export ROS_MASTER_URI=http://192.168.99.110:11311
 export ROS_IP=192.168.99.115
 ```
 
-Replace `192.168.99.150` with the actual IP address of your Linux computer.
+Replace `192.168.99.115` with the actual IP address of your Linux computer.
 
 ### 3.3 Connect to a MiR100
 
