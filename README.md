@@ -24,10 +24,9 @@ MIR100-ROS1-Motion-Control/
 │   └── mir3_net.sh
 │
 ├── scripts/
-│   ├── mir_velocity_time.py
-│   └── mir_odom_path_distance.py
-│
-└── LICENSE
+    ├── mir_velocity_time.py
+    └── mir_odom_path_distance.py
+
 ```
 
 ## 2. Requirements
