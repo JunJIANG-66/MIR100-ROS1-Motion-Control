@@ -62,6 +62,10 @@ First, identify the IP address of your Linux computer:
 ```bash
 hostname -I
 ```
+Or
+```bash
+ifconfig
+```
 
 Example:
 
