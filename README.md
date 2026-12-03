@@ -88,7 +88,7 @@ Example for MIR1:
 
 ```bash
 export ROS_MASTER_URI=http://192.168.99.110:11311
-export ROS_IP=192.168.99.150
+export ROS_IP=192.168.99.115
 ```
 
 Replace `192.168.99.150` with the actual IP address of your Linux computer.
