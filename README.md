@@ -163,9 +163,9 @@ This script controls the MiR100 using:
 
 The theoretical linear travel distance for straight-line motion is:
 
-\[
+$$
 d = v \times t
-\]
+$$
 
 ### Example parameters
 
@@ -193,22 +193,22 @@ Instead of calculating the displacement between the starting position and the cu
 
 The distance calculation is:
 
-\[
+$$
 \Delta d_i =
 \sqrt{(x_i-x_{i-1})^2+(y_i-y_{i-1})^2}
-\]
+$$
 
 The accumulated travel distance is:
 
-\[
-D = \sum_{i=1}^{n}\Delta d_i
-\]
+$$
+D_n = \sum_{i=1}^{n}\Delta d_i
+$$
 
 The robot stops when:
 
-\[
-D \geq D_{target}
-\]
+$$
+D_n \geq D_{\text{target}}
+$$
 
 This method supports straight-line and curved translational motion.
 
