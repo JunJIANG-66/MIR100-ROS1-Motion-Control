@@ -218,7 +218,7 @@ This method supports straight-line and curved translational motion.
 target_distance = 1.0
 
 linear_velocity = 0.1
-angular_velocity = 0.2
+angular_velocity = 0.08
 ```
 
 Run the script:
